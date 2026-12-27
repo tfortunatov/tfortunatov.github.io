@@ -11,11 +11,14 @@ layout: default
 {% for post in site.posts %}
 <a class="row" href="{{ post.url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time><div><h3>{{ post.title }}</h3><p>{{ post.summary }}</p></div><span class="arrow">→</span></a>
 {% endfor %}</section>
+{% if site.show_projects %}
 <section id="projects"><h2>Projects</h2><div class="grid">
-<div><h3>Session Bridge</h3><p>A local controller that tracks handoffs between engineering agents and records the evidence behind each decision.</p></div>
-<div><h3>Aetheria</h3><p>A personal AI companion that explores how to keep private conversations separate from a live broadcast.</p></div>
-<div><h3>Transcript Collector</h3><p>A PowerShell tool for collecting YouTube captions, tracing each transcript to its source and reporting incomplete downloads.</p></div>
+<div><span class="tag">In progress</span><h3>Session Bridge</h3><p>A local controller that tracks handoffs between engineering agents and records the evidence behind each decision.</p></div>
+<div><span class="tag">In progress</span><h3>Aetheria</h3><p>A personal AI companion that explores how to keep private conversations separate from a live broadcast.</p></div>
+<div><span class="tag">In progress</span><h3>Transcript Collector</h3><p>A PowerShell tool for collecting YouTube captions, tracing each transcript to its source and reporting incomplete downloads.</p></div>
+<div><span class="tag">In progress</span><h3><a href="https://github.com/tfortunatov/mtg_deck_generator">MTG Deck Generator ↗</a></h3><p>A generator of Magic: The Gathering combo decks for Pauper, with a simulator that checks how often a deck's plan is ready on time.</p></div>
 </div></section>
+{% endif %}
 <section id="about"><h2>About me</h2><p>I'm a Lead Systems Engineer at EPAM Systems. My work spans AWS infrastructure, identity and access management, and automation. In my personal projects I explore a question familiar to anyone who operates production systems. How do you know what an automated process actually did?</p></section>
 <script>
 const c=document.querySelector('canvas'),g=c.getContext('2d');

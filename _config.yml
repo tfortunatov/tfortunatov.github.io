@@ -1,6 +1,10 @@
 title: Taras Fortunatov
+author:
+  name: Taras Fortunatov
 url: https://tfortunatov.github.io
 permalink: /writing/:title/
+# Set to true to show the Projects section and its menu link.
+show_projects: false
 plugins:
   - jekyll-feed
 defaults:
