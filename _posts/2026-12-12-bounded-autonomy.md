@@ -2,6 +2,7 @@
 title: "Bounded Autonomy in AI Agent Systems"
 kind: Engineering note
 summary: "Where should an agent’s freedom to act end?"
+description: "An AI agent should know not only how to continue working, but also when it is no longer authorized to. Notes from building a system that coordinates several agents."
 ---
 <h2>How this project took shape</h2>
 <p>The two earlier posts below provide the context for this note: first, the practical problem that led me to build an independent coordination system; then, the broader engineering challenge of governing multiple AI agents throughout the development lifecycle.</p>

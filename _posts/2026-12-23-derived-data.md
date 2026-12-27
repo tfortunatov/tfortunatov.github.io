@@ -2,6 +2,7 @@
 title: "Privacy Boundaries and Derived Data Risks in Personal AI Agent Systems"
 kind: Research article
 summary: "How a harmless-looking summary can reveal details from a private source."
+description: "How a harmless-looking summary can reveal details from a private source. A preliminary privacy assessment of personal AI agents, with Meta Muse as the case study."
 ---
 <p><em>A Preliminary Security and Privacy Assessment of Meta Muse</em></p>
 <details><summary>Original LinkedIn introduction</summary>

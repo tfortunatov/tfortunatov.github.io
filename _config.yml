@@ -1,6 +1,7 @@
 title: Taras Fortunatov
 author:
   name: Taras Fortunatov
+timezone: America/New_York
 url: https://tfortunatov.github.io
 permalink: /writing/:title/
 # Set to true to show the Projects section and its menu link.

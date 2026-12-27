@@ -1,8 +1,10 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8">
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ page.title | escape }} · {% endif %}Taras Fortunatov</title>
-{% assign description = page.summary | default: 'Engineering notes by Taras Fortunatov on agent autonomy, security and infrastructure.' | escape %}{% assign card_title = page.title | default: site.title | escape %}
+{% assign description = page.description | default: page.summary | default: 'Engineering notes by Taras Fortunatov on agent autonomy, security and cloud infrastructure, and on how AI agents handle private data.' | escape %}{% assign card_title = page.title | default: site.title | escape %}
 <meta name="description" content="{{ description }}">
 {% if page.url != "/404.html" %}<link rel="canonical" href="{{ page.url | absolute_url }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
@@ -11,7 +13,8 @@
 <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
 <meta property="og:title" content="{{ card_title }}">
 <meta property="og:description" content="{{ description }}">
-<meta property="og:image" content="{{ '/assets/og.png' | absolute_url }}">
+<meta name="image" property="og:image" content="{{ '/assets/og-card.jpg' | absolute_url }}">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Taras Fortunatov, Lead Systems Engineer">
@@ -36,6 +39,10 @@ article blockquote{margin:32px 0;padding:4px 0 4px 24px;border-left:2px solid va
 article code{font:.85em/1.6 ui-monospace,Consolas,monospace;background:#1c1d25;border:1px solid var(--line);border-radius:5px;padding:.1em .35em}article pre{font-size:17px;background:#1c1d25;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:28px 0;overflow-x:auto;overflow-wrap:normal}article pre code{background:none;border:0;padding:0}
 @media(max-width:380px){header{gap:12px}nav{gap:11px;font-size:12px}}@media(max-width:340px){nav{gap:7px;font-size:11.5px}}
 </style>
+</head>
+<body>
 <header><a class="mark" href="/" aria-label="Taras Fortunatov home">TF<span>.</span></a><nav><a href="/#writing">Writing</a>{% if site.show_projects %}<a href="/#projects">Projects</a>{% endif %}<a href="/#about">About</a><a href="https://www.linkedin.com/in/tfortunatov/">LinkedIn<span class="ext" aria-hidden="true"> ↗</span></a><a href="https://github.com/tfortunatov">GitHub<span class="ext" aria-hidden="true"> ↗</span></a></nav></header>
 <main>{% if page.date %}<article><a class="back" href="/#writing">← All writing</a><small>{{ page.kind }} · {{ page.date | date: "%B %d, %Y" }}</small><h1>{{ page.title | escape }}</h1>{{ content }}{% if page.previous %}<a class="back" href="{{ page.previous.url }}">Next read · {{ page.previous.title }} →</a>{% endif %}</article>{% else %}{{ content }}{% endif %}</main>
-<footer><span>© Taras Fortunatov</span><a href="https://www.linkedin.com/in/tfortunatov/">LinkedIn ↗</a><a href="https://github.com/tfortunatov">GitHub ↗</a><a href="#">Back to top ↑</a></footer></html>
+<footer><span>© Taras Fortunatov</span><a href="https://www.linkedin.com/in/tfortunatov/">LinkedIn ↗</a><a href="https://github.com/tfortunatov">GitHub ↗</a><a href="#">Back to top ↑</a></footer>
+</body>
+</html>

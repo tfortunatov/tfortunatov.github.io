@@ -2,6 +2,7 @@
 title: "When Human-in-the-Loop Becomes a Security Risk"
 kind: Engineering note
 summary: "What can a person actually verify before clicking Approve?"
+description: "When an AI agent asks for approval too often, people stop reading what they approve. Why that is an architectural problem, and which mechanisms can address it."
 ---
 <p>Human approval is often presented as a fundamental safety mechanism in agentic AI systems.</p>
 <p>But what happens when an AI agent requests approval so frequently that the human stops paying attention?</p>
