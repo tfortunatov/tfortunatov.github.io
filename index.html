@@ -1,0 +1,36 @@
+---
+layout: default
+---
+<div class="hero">
+<small>Lead Systems Engineer</small>
+<h1>Taras Fortunatov<em>.</em></h1>
+<p>I build cloud infrastructure and write about how AI agents handle permissions, private data and human oversight.</p>
+<canvas aria-hidden="true"></canvas>
+</div>
+<section id="writing"><div class="bar"><h2>Selected writing</h2><a href="/feed.xml">RSS ↗</a></div>
+{% for post in site.posts %}
+<a class="row" href="{{ post.url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time><div><h3>{{ post.title }}</h3><p>{{ post.summary }}</p></div><span class="arrow">→</span></a>
+{% endfor %}</section>
+<section id="projects"><h2>Projects</h2><div class="grid">
+<div><h3>Session Bridge</h3><p>A local controller that tracks handoffs between engineering agents and records the evidence behind each decision.</p></div>
+<div><h3>Aetheria</h3><p>A personal AI companion that explores how to keep private conversations separate from a live broadcast.</p></div>
+<div><h3>Transcript Collector</h3><p>A PowerShell tool for collecting YouTube captions, tracing each transcript to its source and reporting incomplete downloads.</p></div>
+</div></section>
+<section id="about"><h2>About me</h2><p>I'm a Lead Systems Engineer at EPAM Systems. My work spans AWS infrastructure, identity and access management, and automation. In my personal projects I explore a question familiar to anyone who operates production systems. How do you know what an automated process actually did?</p></section>
+<script>
+const c=document.querySelector('canvas'),g=c.getContext('2d');
+function draw(){
+ c.width=c.clientWidth*2;c.height=c.clientHeight*2;g.scale(c.width/640,c.height/400);
+ const {sin,cos,exp,pow}=Math;
+ const bell=x=>exp(-x*x);
+ for(let j=0;j<76;j++){
+ let z=j/75;g.beginPath();
+ for(let x=0;x<=640;x+=2){
+ let y=214+z*135-144*bell((x-400+z*135)/98)*bell((z-.28)*3)-80*bell((x-543+z*44)/87)*bell((z-.58)*4)+18*sin(x/56+z*6)+8*cos(x/28-z*4);
+ if(!x)g.moveTo(x,y);else g.lineTo(x,y)
+ }
+ g.strokeStyle='rgba(182,154,255,'+(.14+.69*pow(sin(z*3.14),.8))+')';g.lineWidth=1;g.stroke()
+ }
+}
+new ResizeObserver(draw).observe(c);draw()
+</script>
