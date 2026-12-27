@@ -1,0 +1,10 @@
+title: Taras Fortunatov
+url: https://tfortunatov.github.io
+permalink: /writing/:title/
+plugins:
+  - jekyll-feed
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
